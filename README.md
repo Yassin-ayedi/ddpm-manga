@@ -4,7 +4,6 @@ A Denoising Diffusion Probabilistic Model written from scratch in PyTorch and tr
 [Manga109](http://www.manga109.org/en/), explained step by step in six Jupyter notebooks.
 
 - **Weights:** https://huggingface.co/yAissin/ddpm-manga
-- **Demo:** https://huggingface.co/spaces/yAissin/ddpm-manga-demo
 
 ## Results
 
