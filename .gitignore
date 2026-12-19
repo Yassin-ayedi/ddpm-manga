@@ -1,0 +1,8 @@
+Manga109/
+*.pt
+*.safetensors
+checkpoints*/
+samples/
+__pycache__/
+.venv/
+.ipynb_checkpoints/
