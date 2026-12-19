@@ -17,7 +17,7 @@ p.add_argument("--out", default="panels.png")
 a = p.parse_args()
 
 name = "model.safetensors" if a.size == 128 else "model_x64.safetensors"
-weights = a.weights or hf_hub_download("yAissin/ddpm-manga", name)
+weights = a.weights or hf_hub_download("yAissin/denoir", name)
 device = "cuda" if torch.cuda.is_available() else "cpu"
 images = sample(load_model(weights, device), a.n, a.size, a.steps, a.seed)
 save_image(images, a.out, nrow=4)
