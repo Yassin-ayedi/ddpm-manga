@@ -31,6 +31,7 @@ coherent characters, and the "text" is not readable Japanese. It was trained for
 | `Phase3_Forward_Process` | Cosine schedule, vectorised `q_sample`, tests |
 | `Phase4_UNet` | Time embedding, ResBlock, attention, U-Net |
 | `Phase5_Training` | Training loop, AdamW, cosine LR, gradient clipping, checkpoints |
+| `Phase5_Training_Colab_128px` | The Google Colab version of Phase 5 used for the 128px run |
 | `Phase6_Sampling` | DDPM sampler, denoising trajectory, real vs generated |
 
 Outputs showing real Manga109 panels were removed, because the dataset may not be redistributed.
@@ -91,8 +92,8 @@ images = sample(model, n=4, image_size=128, steps=50, seed=42)   # [4, 1, 128, 1
      annotations/<BookName>.xml
    ```
 2. Run the notebooks in order.
-3. `Phase5_Training` is set for the 64px run. For 128px, change `CFG`: `image_size=128`,
-   `batch_size=64`, `num_epochs=20`.
+3. `Phase5_Training` is the local 64px run. For 128px on Google Colab, use `Phase5_Training_Colab_128px`
+   and adjust its Google Drive paths to yours.
 4. To run `Phase6_Sampling` with the trained checkpoint:
    ```bash
    hf download yAissin/ddpm-manga --include "checkpointsx128/*" --local-dir .
