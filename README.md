@@ -55,7 +55,7 @@ Losses at different resolutions are not directly comparable.
 ## Setup
 
 ```bash
-git clone https://github.com/<your-github-username>/ddpm-manga.git
+git clone https://github.com/Yassin-ayedi/ddpm-manga.git
 cd ddpm-manga
 python -m venv .venv
 source .venv/bin/activate        # Windows: .venv\Scripts\activate
